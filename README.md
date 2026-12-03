@@ -20,15 +20,13 @@ INSTALLATION [Termux]
 • pip install requests
 
 • python3 sms.py
-
-
-
-
-
-
-
-
-
+‌
+‌
+‌
+‌
+‌
+‌
+‌
 
 INSTALLATION [Linux]
 
@@ -49,7 +47,10 @@ INSTALLATION [Linux]
 •  pip3 install requests
 
 •  python3 sms.py
-
+‌
+‌
+‌
+‌
 
 ID : Mr_Rased
 Channel Telegram : Channel_Rased
